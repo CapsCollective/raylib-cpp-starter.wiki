@@ -1,5 +1,7 @@
-[Starter Kit GitHub](https://github.com/CapsCollective/raylib-cpp-starter "raylib-cpp-starter repository on GitHub")
+[Wiki Home](https://github.com/CapsCollective/raylib-cpp-starter/wiki "raylib-cpp-starter wiki page home")
 &nbsp;&nbsp;\|&nbsp;&nbsp;
-[Starter Kit Wiki](https://github.com/CapsCollective/raylib-cpp-starter/wiki "raylib-cpp-starter wiki page home")
+[raylib-cpp-starter](https://github.com/CapsCollective/raylib-cpp-starter "raylib-cpp-starter repository on GitHub")
 &nbsp;&nbsp;\|&nbsp;&nbsp;
-[www.raylib.com](https://www.raylib.com/ "raylib website")
+[raylib](https://github.com/raysan5/raylib "raylib GitHub")
+&nbsp;&nbsp;\|&nbsp;&nbsp;
+[raylib-cpp](https://github.com/robloach/raylib-cpp "C++ bindings GitHub")
